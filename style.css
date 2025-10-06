@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    position: relative;
+    font-family: "Solway", serif;
+
+}
+body{
+    
+    overflow-x: hidden;
+}
+
+#bgg{
+     width: 100%;
+position: absolute;
+   position: fixed;
+    height: 100%;
+    background-image:url('/assets/Background.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color:rgb(139, 132, 132) ;
+    background-blend-mode: darken;
+    z-index: -1;
+
+
+}
+
+
+img{
+
+    height: 100px;
+}
+
+.container{
+
+margin-top: 100px;
+
+}
+
+#my{
+
+    margin-top: 10px;
+    padding-left: 150px
+    
+}
+
+#para{
+    margin-top: 100px;
+}
+
+video{
+
+    height: 400px;
+margin-top: -120px;
+}
+
+.about-contents{
+
+margin-left: -200px;
+margin-top: -100px;
+}
+
+.contact-container{
+
+    margin-left: 690px;
+}
